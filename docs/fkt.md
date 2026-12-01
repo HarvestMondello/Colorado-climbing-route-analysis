@@ -339,7 +339,7 @@ na
 
 | Route                                                                                                                                                  | Time     | Date       | Climbers               | Formation                                         | Trailhead     | Verification                                                  |                                                               |
 | ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ---------- | ---------------------- | ------------------------------------------------- | ------------- | ------------------------------------------------------------- | ------------------------------------------------------------- |
-| Naked Edge and Yellow Spur linkup | 58:50 | 11-30-2026 | Stefan Griebel, Michael Reese | Redgarden Wall: Tower Tow and Tower One |                        | [GPS Verification](https://www.strava.com/activities/21182296722/) | []()           |
+| Naked Edge and Yellow Spur linkup | 58:50 | 11-30-2026 | Stefan Griebel, Michael Reese | Redgarden Wall: Tower Tow and Tower One |             SoBo Creek footbridge (B2B)           | [GPS Verification](https://www.strava.com/activities/21182296722/) | []()           |
 
 <br />
 
