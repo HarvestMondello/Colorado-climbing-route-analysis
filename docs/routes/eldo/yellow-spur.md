@@ -163,8 +163,8 @@ Dec | █                              3.6%
 
 ### FKT History (B2B): The Yellow Spur (bridge to bridge)
 
-| Time  | Date        | Climbers                    | Notes        | Verification                                                                       | Verification 2                                                                    |
-| ----- | ----------- | --------------------------- | ------------ | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --- | --- | --- |
+| Time  | Date       | Climbers                      | Notes                                                                                                             | Verification                                                                          | Verification 2                                                                          |
+| ----- | ---------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
 | 28:04 | 2026-07-23  | Michael Reese, Jack Gugel   | Current FKT  | [GPS Verification](https://www.strava.com/activities/19434761338)                  |                                                                                   |
 | 29:21 | 2026-07-07  | Michael Reese, Jack Gugel   |              | [GPS Verification](https://www.strava.com/activities/19217626802)                  |                                                                                   |
 | 29:35 | 2021-03-03  | Jack Neus, Joe Kennedy      |              | [GPS Verification](https://www.strava.com/activities/6769287759)                   | [GPS Verification2](https://www.strava.com/activities/6769357740)                 |
@@ -179,8 +179,8 @@ Dec | █                              3.6%
 
 ### Route only FKT: The Yellow Spur (route only)
 
-| Time  | Date       | Climbers                   | Notes       | Verification                                                      | Verification 2                                                    |
-| ----- | ---------- | -------------------------- | ----------- | ----------------------------------------------------------------- | ----------------------------------------------------------------- | --- |
+| Time  | Date       | Climbers                      | Notes                                                                                                             | Verification                                                                          | Verification 2                                                                          |
+| ----- | ---------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
 | 28:04 | 2026-07-23 | Michael Reese, Jack Gugel  | Current FKT | [GPS Verification](https://www.strava.com/activities/19434761338) |                                                                   |     |
 | 10:48 | 2021-03-03 | Jack Neus, Joe Kennedy     |             | [GPS Verification](https://www.strava.com/activities/6769287759)  | [GPS Verification2](https://www.strava.com/activities/6769357740) |
 | 12:40 | 1998-06-xx | Mic "Sick" Fairchild, solo |             | Speed Climbing! by Florine & Wright, 2nd Ed                       |                                                                   |
@@ -189,8 +189,8 @@ Dec | █                              3.6%
 
 - 7 known climbers to date have gone sub 45 include 4 that have gone sub 30. There's very likely others under the raidar.
 
-| Time  | Date       | Climbers                      | Notes                                 | Verification                                                       | Verification 2                                                     |
-| ----- | ---------- | ----------------------------- | ------------------------------------- | ------------------------------------------------------------------ | ------------------------------------------------------------------ | --- | --- | --- |
+| Time  | Date       | Climbers                      | Notes                                                                                                             | Verification                                                                          | Verification 2                                                                          |
+| ----- | ---------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
 | 28:04 | 2026-07-23 | Michael Reese, Jack Gugel     | Current FKT                           | [GPS Verification](https://www.strava.com/activities/19434761338)  |                                                                    |     |
 | 29:35 | 2021-03-03 | Jack Neus, Joe Kennedy        |                                       | [GPS Verification](https://www.strava.com/activities/6769287759)   | [GPS Verification2](https://www.strava.com/activities/6769357740)  |
 | 32:03 | 11-30-2026 | Stefan Griebel, Michael Reese | Yellow Spur portion of Naked Spur FKT | [GPS Verification](https://www.strava.com/activities/21182296722/) | []()                                                               |
