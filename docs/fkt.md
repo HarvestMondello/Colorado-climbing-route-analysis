@@ -337,9 +337,9 @@ na
 
 ### Eldorado Canyon: Formation linkup FKTs
 
-| Route                                                                                                                                                  | Time     | Date       | Climbers               | Formation                                         | Trailhead     | Verification                                                  |                                                               |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ---------- | ---------------------- | ------------------------------------------------- | ------------- | ------------------------------------------------------------- | ------------------------------------------------------------- |
-| Naked Edge and Yellow Spur linkup | 58:50 | 11-30-2026 | Stefan Griebel, Michael Reese | Redgarden Wall: Tower Tow and Tower One |             SoBo Creek footbridge (B2B)           | [GPS Verification](https://www.strava.com/activities/21182296722/) | []()           |
+| Route                                                                                                                                                  | Time     | Date       | Climbers               | Formation                                         | Trailhead     | Verification                                                  |        Verification 2                                                       |Splits
+| ------------------------------------------------------------------------------------------------------------------------------------------------------ | -------- | ---------- | ---------------------- | ------------------------------------------------- | ------------- | ------------------------------------------------------------- | ------------------------------------------------------------- |------------------------------------------------------------- |
+| Naked Edge and Yellow Spur linkup | 58:50 | 11-30-2026 | Stefan Griebel, Michael Reese | Redgarden Wall: Tower Tow and Tower One |             SoBo Creek footbridge (B2B)           | [GPS Verification](https://www.strava.com/activities/21182296722/) | [GPS Verification](https://www.strava.com/activities/21183186352)       |Edge: 27:38 Spur: 31:12
 
 <br />
 
