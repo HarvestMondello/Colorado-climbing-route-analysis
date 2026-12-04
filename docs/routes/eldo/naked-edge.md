@@ -190,7 +190,7 @@ Dec | █                              3.4%
 | 24:29 | 2015-09-19 | Stefan Griebel, Jason Wells   |                                                                                                                   |                                                                                       |                                                                                         |
 | 24:45 | 2025-10-17 | Jack Neus, Quinn Davie        |                                                                                                                   | [GPS Verification](https://www.strava.com/activities/16175626536)                     | [GPS Verification 2](https://www.strava.com/activities/16174824116#3414435780969046232) |
 | 24:57 | 2014-10-08 | Scott Bennett, Brad Gobright  |                                                                                                                   |                                                                                       |                                                                                         |
-| 26:47 | 11-30-2026 | Stefan Griebel, Michael Reese | Naked Edge portion of Naked Spur FKT                                                                              | [GPS Verification](https://www.strava.com/activities/21182296722/)                    | []()                                                                                    |
+| 27:38 | 11-30-2026 | Stefan Griebel, Michael Reese | Naked Edge portion of Naked Spur FKT, total activity 58:50                                                                             | [GPS Verification](https://www.strava.com/activities/21182296722/)                    | [GPS Verification](https://www.strava.com/activities/21183186352)                                                                                   |
 | 27:03 | 2023-09-18 | Joe Kennedy, John Alcorn      |                                                                                                                   | [GPS Verification](https://www.strava.com/activities/9876877583)                      |                                                                                         |
 | 28:03 | 2026-08-13 | John Alcorn, Forrest Freeman  |                                                                                                                   | [GPS Verification](https://www.strava.com/activities/19726671767#3523004514159732852) |
 | 28:35 | 2024-09-13 | Jack Neus, Lynn Anderson      | First women under 30 min                                                                                          | [GPS Verification](https://www.strava.com/activities/12403561283)                     | [GPS Verification](https://www.strava.com/activities/12403791278)                       |
@@ -215,9 +215,9 @@ Dec | █                              3.4%
 
 ### Naked Edge and Yellow Spur linkup FKT:
 
-| Time  | Date       | Climbers                      | Notes                                 | Verification                                                       | Verification 2 |
-| ----- | ---------- | ----------------------------- | ------------------------------------- | ------------------------------------------------------------------ | -------------- |
-| 58:50 | 11-30-2026 | Stefan Griebel, Michael Reese | Naked Edge and Yellow Spur FKT linkup | [GPS Verification](https://www.strava.com/activities/21182296722/) | []()           |
+| Time  | Date       | Climbers                      | Notes                                 | Verification                                                       | Verification 2 |Splits |
+| ----- | ---------- | ----------------------------- | ------------------------------------- | ------------------------------------------------------------------ | -------------- |-------------- |
+| 58:50 | 11-30-2026 | Stefan Griebel, Michael Reese | Naked Edge and Yellow Spur FKT linkup | [GPS Verification](https://www.strava.com/activities/21182296722/) | [GPS Verification](https://www.strava.com/activities/21183186352)        | Edge: 27:38 Spur: 31:12
 
 <br>
 

@@ -189,20 +189,21 @@ Dec | █                              3.6%
 
 - 7 known climbers to date have gone sub 45 include 4 that have gone sub 30. There's very likely others under the raidar.
 
-| Time  | Date       | Climbers                      | Notes                                                                                                             | Verification                                                                          | Verification 2                                                                          |
-| ----- | ---------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |
+| Time  | Date       | Climbers                      | Notes                                                                                                             | Verification                                                                          | Verification 2                                                                          |Splits |
+| ----- | ---------- | ----------------------------- | ----------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------- |--------------------------------------------------------------------------------------- |
 | 28:04 | 2026-07-23 | Michael Reese, Jack Gugel     | Current FKT                           | [GPS Verification](https://www.strava.com/activities/19434761338)  |                                                                    |     |
 | 29:35 | 2021-03-03 | Jack Neus, Joe Kennedy        |                                       | [GPS Verification](https://www.strava.com/activities/6769287759)   | [GPS Verification2](https://www.strava.com/activities/6769357740)  |
-| 32:03 | 11-30-2026 | Stefan Griebel, Michael Reese | Yellow Spur portion of Naked Spur FKT | [GPS Verification](https://www.strava.com/activities/21182296722/) | []()                                                               |
+| 31:12 | 11-30-2026 | Stefan Griebel, Michael Reese | Yellow Spur portion of Naked Spur FKT | [GPS Verification](https://www.strava.com/activities/21182296722/) | [GPS Verification](https://www.strava.com/activities/21183186352)        | Edge: 27:38 Spur: 31:12                                                            |
 | 36:05 | 2020-08-08 | Bill Wright, Danny Gilbert    |                                       | [GPS Verification](https://www.strava.com/activities/3882758948)   | [GPS Verification 2](https://www.strava.com/activities/3882911091) |     |     |     |
 
 <br>
 
 ### Naked Edge and Yellow Spur linkup FKT:
 
-| Time  | Date       | Climbers                      | Notes                                 | Verification                                                       | Verification 2 |
-| ----- | ---------- | ----------------------------- | ------------------------------------- | ------------------------------------------------------------------ | -------------- |
-| 58:50 | 11-30-2026 | Stefan Griebel, Michael Reese | Naked Edge and Yellow Spur FKT linkup | [GPS Verification](https://www.strava.com/activities/21182296722/) | []()           |
+| Time  | Date       | Climbers                      | Notes                                 | Verification                                                       | Verification 2 |Splits |
+| ----- | ---------- | ----------------------------- | ------------------------------------- | ------------------------------------------------------------------ | -------------- |-------------- |
+| 58:50 | 11-30-2026 | Stefan Griebel, Michael Reese | Naked Edge and Yellow Spur FKT linkup | [GPS Verification](https://www.strava.com/activities/21182296722/) | [GPS Verification](https://www.strava.com/activities/21183186352)        | Edge: 27:38 Spur: 31:12
+
 
 [Colorado FKTs Page](https://github.com/HarvestMondello/Colorado-climbing-route-analysis/blob/main/docs/fkt.md)
 
